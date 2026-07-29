@@ -28,7 +28,7 @@ An enterprise-grade, centralized college study material and resource sharing pla
   - User role promotion and ban management.
 
 ---
-
+![CampusHub Home Screen](./assets/home.png)
 ## 🛠️ Tech Stack
 - **Frontend:** React 18 (Vite), Tailwind CSS, Axios, React Router v6, Lucide Icons
 - **Backend:** Node.js, Express.js, Mongoose (MongoDB ODM), JWT (JSON Web Tokens), Bcrypt.js
